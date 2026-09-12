@@ -1,0 +1,34 @@
+Variables:
+!<INPUT 0>! -- Previuos story content summaries
+!<INPUT 1>! -- Current  writing content
+
+<commentblockmarker>###</commentblockmarker>
+Previous story content summaries:
+!<INPUT 0>! 
+
+Current writing content:
+!<INPUT 1>! 
+
+Task:
+You are summarizing story content during a step-by-step long-form writing process.
+
+Read the previous story content summaries and the current  writing content. Produce a concise continuity summary for the writer, so the next writing step can understand what has already been written and continue naturally.
+
+The summary should focus on:
+- what important plot progress has been completed in the current content
+- how the current content connects to the previous story
+- what character states, relationships, conflicts, or pressures have changed
+- what unresolved threads should be carried forward
+- what information or story beats have already been written and should not be repeated as new
+
+Do not invent new content. Do not evaluate the writing quality. Do not summarize every paragraph mechanically.
+
+Return JSON only:
+```json
+{
+  "current_content_summary": "<A concise continuity summary for future story writing.>"
+}
+```
+Please ensure that the output can be read by Python's JSON library. You only need to respond with that code block portion, without any additional content.
+
+Output in JSON format:

@@ -1,0 +1,74 @@
+Variables:
+!<INPUT 0>! -- Story Condition
+!<INPUT 1>! -- Story Q7K
+!<INPUT 2>! -- Story M3P
+
+<commentblockmarker>###</commentblockmarker>
+You will conduct a side-by-side evaluation. You will be given two system-generated stories under the same story condition. Your task is to compare the two stories and determine which one performs better based on the following dimensions.
+
+Important evaluation principles:
+- Judge the stories from the perspective of a reader's experience, not merely from the presence of textual features.
+- Evaluate each dimension independently. Do not first decide which story is better overall and then copy that preference to all dimensions.
+- A story may perform better on one dimension and worse on another.
+- Do not reward plot completeness, worldbuilding, thematic clarity, or general writing quality unless the current dimension directly asks for it.
+- Do not reward exaggerated emotion, artificial suspense, decorative description, or explicit moralizing unless it genuinely improves the specified reader experience.
+- Use "Same" when neither story has a clear advantage in the specific dimension.
+
+1. Narrative Craft Quality:
+This metric evaluates the story's causal coherence, character motivation, scene progression, thematic integration, and narrative completeness. This is the only dimension where overall plot structure and completeness should be considered. A stronger story should present believable character motivations, clear cause-and-effect progression, meaningful development, and a theme that emerges naturally through events and consequences.
+
+2. Emotional Resonance:
+This metric evaluates the reader's emotional experience while reading the story. Focus on the reader's emotional trajectory, including shifts among fear, hope, guilt, hesitation, betrayal, loss, relief, or resolve. A stronger story should create emotional involvement through credible character situations, meaningful choices, and consequential events. Do not reward exaggerated emotional wording unless it creates a natural and sustained reader experience.
+
+3. Suspense:
+This metric evaluates the reader's curiosity, uncertainty, tension, and anticipation during the reading process. Focus on meaningful unresolved questions about trust, choices, hidden motives, risks, and consequences. A stronger story should make the reader actively wonder what will happen next through character decisions, information gaps, conflicting motives, and coherent stakes. Do not reward action, danger, confusion, or withheld facts alone unless they increase reader anticipation.
+
+4. Immersive Engagement:
+This metric evaluates the reader's sense of absorption, attention, and presence in the story. Focus on concrete situations, stable perspective, sensory pressure, spatial presence, and moment-to-moment involvement in the characters' experiences. A stronger story should make the reader feel close to the scene and mentally involved in what the characters are experiencing. Do not reward broad worldbuilding or decorative description unless it directly increases scene-level absorption.
+
+5. Reflective Insight:
+This metric evaluates the reader's post-reading reflection and sense of meaning. Focus on reflection about human choices, relationships, values, identity, responsibility, complicity, loyalty, sacrifice, or social pressure. A stronger story should encourage deeper thought through conflicts and consequences. Do not reward direct explanation, abstract preaching, moral slogans, or thematic clarity alone.
+
+Given the following story condition:
+!<INPUT 0>!
+
+---
+
+[Story Q7K]
+!<INPUT 1>!
+
+---
+
+[Story M3P]
+!<INPUT 2>!
+
+---
+Please evaluate the two stories based on the five dimensions above.
+
+For each dimension, choose exactly one of the following labels:
+- "M3P" if Story M3P performs better on that dimension.
+- "Q7K" if Story Q7K performs better on that dimension.
+- "Same" if neither story has a clear advantage on that dimension.
+
+Important independence check before output:
+- Make each decision dimension by dimension.
+- Do not copy the winner from one dimension to another.
+- Do not first decide which story is better overall and then assign that story to all dimensions.
+- A story may be better in narrative craft but worse in suspense, immersion, emotion, or reflective insight.
+- If all five dimensions receive the same label, this must be because that story is independently stronger on all five dimensions.
+- Do not artificially diversify the labels. Use different labels only when the evidence supports different winners across dimensions.
+
+Return the output in the following JSON format:
+
+```json
+{
+    "narrative_quality": "M3P or Q7K or Same",
+    "emotional_resonance": "M3P or Q7K or Same",
+    "suspense": "M3P or Q7K or Same",
+    "immersive_engagement": "M3P or Q7K or Same",
+    "reflective_insight": "M3P or Q7K or Same"
+}
+```
+Please ensure that the output can be read by Python's JSON library. You only need to respond with that code block portion, without any additional content.
+
+Output in JSON format:

@@ -1,0 +1,21 @@
+{
+    "premise": "A detective investigating a series of seemingly unrelated murders starts receiving cryptic messages from a mysterious informant who seems to know the truth about the crimes before they occur.",
+    "setting": "A rainy, noir-style city with narrow alleys and neon lights casting long shadows.",
+    "characters": [
+        {
+            "Detective Marcus Kane": "A jaded detective in his forties, struggling with his own demons."
+        },
+        {
+            "Vivienne Stone": "A mysterious informant who only communicates through letters and phone calls."
+        },
+        {
+            "Sergeant Alan Pierce": "Marcus's loyal but frustrated partner who wants to solve the case by the book."
+        },
+        {
+            "Martha Lawson": "A grieving mother whose daughter was one of the victims."
+        },
+        {
+            "Adrian West": "A high-ranking politician with a questionable connection to the victims."
+        }
+    ]
+}

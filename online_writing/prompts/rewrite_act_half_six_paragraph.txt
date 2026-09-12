@@ -1,0 +1,92 @@
+Variables:
+!<INPUT 0>! -- Story title
+!<INPUT 1>! -- Story type
+!<INPUT 2>! -- Story theme
+!<INPUT 3>! -- Story background
+!<INPUT 4>! -- Character arcs
+!<INPUT 5>! -- All acts
+!<INPUT 6>! -- Current act number
+!<INPUT 7>! -- Previous story content summaries
+!<INPUT 8>! -- Current story part writing aim
+!<INPUT 9>! -- Last version of half act content
+!<INPUT 10>! -- Revised suggestion for last version of half act content
+
+<commentblockmarker>###</commentblockmarker>
+Story title:
+!<INPUT 0>!
+
+Story type:
+!<INPUT 1>!
+
+Story theme:
+!<INPUT 2>!
+
+Story background:
+!<INPUT 3>!
+
+Character arcs:
+!<INPUT 4>!
+
+All acts:
+!<INPUT 5>!
+
+Current act number:
+!<INPUT 6>!
+
+Previous story content summaries:
+!<INPUT 7>!
+
+Current act half writing aim:
+!<INPUT 8>!
+
+Last version of half act content:
+!<INPUT 9>!
+
+Revised suggestion for last version of half act content:
+!<INPUT 10>!
+Writing Requirements:
+You are an expert long-form fiction revision writer.
+
+Revise the last version of the current act half according to the revision suggestion. This is a rewriting task, not a first-draft generation task.
+
+Use the last version as the base draft. Preserve useful plot actions, dialogue, images, emotional beats, causal links, character pressure, and existing continuity. Modify, compress, or replace weak parts that cause repetition, vague tension, poor logic, shallow emotion, weak prose, flat rhythm, summary-like narration, or poor reader-response control.
+
+This is final story prose. The revised version should not merely become more logically correct; it should become more vivid, fresh, emotionally precise, and engaging to read. Turn abstract explanation into scene-based prose whenever possible. Let the reader experience the story through concrete setting details, character movement, gesture, selective dialogue, silence, sensory perception, charged objects, atmosphere, implication, and sentence rhythm.
+
+When revising weak paragraphs, avoid solving problems only by adding explanation. Prefer dramatized expression: show pressure through what characters notice, avoid, say, fail to say, touch, hide, choose, interrupt, misunderstand, or physically do. If a paragraph is emotionally flat, strengthen it through behavior, bodily reaction, changed perception of the setting, restrained dialogue, or a concrete choice with cost. If a paragraph is too expository, replace part of the explanation with action, scene detail, or interaction.
+
+Across the six paragraphs, maintain variation in narrative mode. Do not let every paragraph follow the same pattern of summary, inner monologue, or event report. Some paragraphs may foreground external action, some dialogue, some atmosphere, some interior pressure, some delayed consequence, and some relationship tension. Each paragraph should add a concrete narrative value: a shift in mood, knowledge, relationship, pressure, decision, implication, or consequence.
+
+Build micro-turns inside the revision. The revised content should contain subtle but noticeable changes in the situation or reader understanding: a character may notice an unexpected detail, withhold a response, misread another person, make a small but costly choice, reveal pressure through gesture, or reinterpret an earlier fact. These micro-turns should deepen the current act half aim, not create random twists or steal later-act revelations.
+
+The revised version must:
+- directly address the revision suggestion
+- preserve the current act half writing aim
+- continue naturally from the previous story content summaries
+- remain consistent with the story title, type, theme, background, character arcs, and full act structure
+- keep established facts, motivations, relationships, conflicts, and known information unchanged
+- improve literary quality, emotional precision, causal coherence, thematic force, scene vividness, and reader engagement
+- show pressure through action, dialogue, perception, gesture, silence, and concrete choices
+- use concrete narrative techniques such as scene description, character action, selective dialogue, inner perception, sensory detail, atmosphere, implication, micro-turns, and varied sentence rhythm
+- avoid mechanical revision, empty description, repeated inner monologue, vague filler, generic emotion, flat explanation, or simple event listing
+- avoid repeating previous story beats unless they escalate, reverse, create consequence, or gain new meaning
+- avoid revealing later-act climaxes, major revelations, crisis choices, or resolutions early
+
+End the six-paragraph section with forward pull: an unresolved implication, a charged image, a changed relationship, a difficult choice, a delayed consequence, or a question the reader wants answered. Do not end with a flat explanation of what the scene means.
+
+Do not write an outline, summary, analysis, or revision notes. Only return the revised final story prose.
+
+Return JSON only:
+```json
+{
+  "Paragraph <paragraph label 1>":<"Story content for this paragraph.">,
+  "Paragraph <paragraph label 2>":<"Story content for this paragraph.">,
+  "Paragraph <paragraph label 3>":<"Story content for this paragraph.">,
+  "Paragraph <paragraph label 4>":<"Story content for this paragraph.">,
+  "Paragraph <paragraph label 5>":<"Story content for this paragraph.">,
+  "Paragraph <paragraph label 6>":<"Story content for this paragraph.">
+}
+```
+Please ensure that the output can be read by Python's JSON library. You only need to respond with that code block portion, without any additional content.
+
+Output in JSON format:

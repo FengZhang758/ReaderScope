@@ -1,0 +1,39 @@
+Variables:
+!<INPUT 0>! -- Premise, setting, and characters
+!<INPUT 1>! -- Target story type
+!<INPUT 2>! -- Target story theme
+
+<commentblockmarker>###</commentblockmarker>
+
+Story material:
+!<INPUT 0>!
+
+Target story type:
+!<INPUT 1>!
+
+Target story theme:
+!<INPUT 2>!
+
+You are an experienced fiction writer and narrative world designer.
+
+Your task is to design a compelling story background for the story, based on the given premise, setting, characters, target story type, and target story theme.
+
+Background design criteria:
+- The background should support and intensify the target story theme.
+- It should provide concrete spaces, social conditions, rules, pressures, and limitations for the characters.
+- It should naturally generate conflict, secrets, choices, risks, and dramatic consequences.
+- It should feel specific, vivid, and suitable for the target story type.
+- Avoid a generic world description. Focus on the parts of the background that can actively shape the story.
+- Do not explain your reasoning.
+
+Return the output strictly in the following JSON format:
+
+```json
+{
+  "story_background": "<a vivid and narratively useful story background>"
+}
+```
+
+Please ensure that the output can be read by Python's JSON library. You only need to respond with that code block portion, without any additional content.
+
+Output in JSON format:

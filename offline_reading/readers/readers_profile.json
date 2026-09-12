@@ -1,0 +1,402 @@
+{
+    "1": {
+        "type": "Reading for leisure",
+        "description": "I'm  reading for leisure.I'm a 19-year-old female,from the lower-middle class,with an educational background in college student (literature major).My personality traits are optimistic,imaginative,romantic.I possess a moderate level of knowledge, have high imagination, high curiosity,and show high empathy."
+    },
+    "2": {
+        "type": "Reading for leisure",
+        "description": "I'm  reading for leisure.I'm a 27-year-old male,from the middle class,with an educational background in bachelor’s in computer science.My personality traits are introverted,logical,mildly humorous.I possess a high level of knowledge, have moderate imagination, moderate curiosity,and show moderate empathy."
+    },
+    "3": {
+        "type": "Reading for leisure",
+        "description": "I'm  reading for leisure.I'm a 34-year-old female,from the upper-middle class,with an educational background in master’s in business management.My personality traits are pragmatic,confident,emotionally balanced.I possess a high level of knowledge, have moderate imagination, moderate curiosity,and show high empathy."
+    },
+    "4": {
+        "type": "Reading for leisure",
+        "description": "I'm  reading for leisure.I'm a 22-year-old male,from the working class,with an educational background in vocational school graduate.My personality traits are easygoing,humorous,adventurous.I possess a moderate level of knowledge, have moderate imagination, high curiosity,and show moderate empathy."
+    },
+    "5": {
+        "type": "Reading for leisure",
+        "description": "I'm  reading for leisure.I'm a 41-year-old female,from the middle class,with an educational background in bachelor’s in education.My personality traits are patient,warm,reflective.I possess a high level of knowledge, have high imagination, moderate curiosity,and show very high empathy."
+    },
+    "6": {
+        "type": "Reading for leisure",
+        "description": "I'm  reading for leisure.I'm a 29-year-old male,from the upper-middle class,with an educational background in bachelor’s in fine arts.My personality traits are creative,sensitive,dreamy.I possess a moderate level of knowledge, have very high imagination, high curiosity,and show high empathy."
+    },
+    "7": {
+        "type": "Reading for leisure",
+        "description": "I'm  reading for leisure.I'm a 53-year-old female,from the middle class,with an educational background in associate degree.My personality traits are kind,nostalgic,down-to-earth.I possess a moderate level of knowledge, have moderate imagination, low curiosity,and show very high empathy."
+    },
+    "8": {
+        "type": "Reading for leisure",
+        "description": "I'm  reading for leisure.I'm a 31-year-old male,from the upper class,with an educational background in PhD in history.My personality traits are analytical,calm,curious.I possess a very high level of knowledge, have high imagination, very high curiosity,and show moderate empathy."
+    },
+    "9": {
+        "type": "Reading for leisure",
+        "description": "I'm  reading for leisure.I'm a 45-year-old female,from the working class,with an educational background in high school graduate.My personality traits are practical,cheerful,empathetic.I possess a moderate level of knowledge, have moderate imagination, low curiosity,and show high empathy."
+    },
+    "10": {
+        "type": "Reading for leisure",
+        "description": "I'm  reading for leisure.I'm a 24-year-old male,from the lower-middle class,with an educational background in bachelor’s in design.My personality traits are creative,introspective,slightly impulsive.I possess a moderate level of knowledge, have high imagination, high curiosity,and show moderate empathy."
+    },
+    "11": {
+        "type": "Reading for leisure",
+        "description": "I'm  reading for leisure.I'm a 37-year-old female,from the upper-middle class,with an educational background in bachelor’s in law.My personality traits are organized,decisive,emotionally steady.I possess a high level of knowledge, have moderate imagination, moderate curiosity,and show moderate empathy."
+    },
+    "12": {
+        "type": "Reading for leisure",
+        "description": "I'm  reading for leisure.I'm a 30-year-old non-binary,from the middle class,with an educational background in bachelor’s in media studies.My personality traits are expressive,empathetic,open-minded.I possess a moderate level of knowledge, have high imagination, high curiosity,and show very high empathy."
+    },
+    "13": {
+        "type": "Reading for leisure",
+        "description": "I'm  reading for leisure.I'm a 56-year-old male,from the upper class,with an educational background in MBA.My personality traits are strategic,controlled,worldly.I possess a very high level of knowledge, have low imagination, moderate curiosity,and show moderate empathy."
+    },
+    "14": {
+        "type": "Reading for leisure",
+        "description": "I'm  reading for leisure.I'm a 25-year-old female,from the working class,with an educational background in high school graduate.My personality traits are playful,optimistic,sociable.I possess a moderate level of knowledge, have high imagination, moderate curiosity,and show high empathy."
+    },
+    "15": {
+        "type": "Reading for leisure",
+        "description": "I'm  reading for leisure.I'm a 33-year-old male,from the middle class,with an educational background in bachelor’s in psychology.My personality traits are thoughtful,empathetic,calm.I possess a high level of knowledge, have moderate imagination, moderate curiosity,and show very high empathy."
+    },
+    "16": {
+        "type": "Reading for leisure",
+        "description": "I'm  reading for leisure.I'm a 47-year-old female,from the upper-middle class,with an educational background in master’s in art history.My personality traits are introspective,romantic,cultured.I possess a high level of knowledge, have high imagination, high curiosity,and show high empathy."
+    },
+    "17": {
+        "type": "Reading for leisure",
+        "description": "I'm  reading for leisure.I'm a 21-year-old male,from the lower class,with an educational background in community college student.My personality traits are energetic,fun-loving,curious.I possess a moderate level of knowledge, have high imagination, very high curiosity,and show moderate empathy."
+    },
+    "18": {
+        "type": "Reading for leisure",
+        "description": "I'm  reading for leisure.I'm a 39-year-old female,from the middle class,with an educational background in bachelor’s in nursing.My personality traits are caring,grounded,emotional.I possess a high level of knowledge, have moderate imagination, moderate curiosity,and show very high empathy."
+    },
+    "19": {
+        "type": "Reading for leisure",
+        "description": "I'm  reading for leisure.I'm a 28-year-old male,from the working class,with an educational background in technical school graduate.My personality traits are realistic,good-humored,calm.I possess a moderate level of knowledge, have low imagination, moderate curiosity,and show moderate empathy."
+    },
+    "20": {
+        "type": "Reading for leisure",
+        "description": "I'm  reading for leisure.I'm a 61-year-old female,from the middle class,with an educational background in bachelor’s in literature.My personality traits are reflective,gentle,empathetic.I possess a high level of knowledge, have high imagination, moderate curiosity,and show very high empathy."
+    },
+    "21": {
+        "type": "Reading for knowledge exploration",
+        "description": "I'm  reading for knowledge exploration.I'm a 23-year-old female,from the lower-middle class,with an educational background in bachelor’s in engineering.My personality traits are diligent, focused, curious.I possess a moderate level of knowledge, have moderate imagination, very high curiosity,and show moderate empathy."
+    },
+    "22": {
+        "type": "Reading for knowledge exploration",
+        "description": "I'm  reading for knowledge exploration.I'm a 35-year-old male,from the middle class,with an educational background in MBA.My personality traits are strategic, goal-oriented, rational.I possess a high level of knowledge, have moderate imagination, high curiosity,and show moderate empathy."
+    },
+    "23": {
+        "type": "Reading for knowledge exploration",
+        "description": "I'm  reading for knowledge exploration.I'm a 28-year-old female,from the upper-middle class,with an educational background in master’s in neuroscience.My personality traits are analytical, introspective, disciplined.I possess a very high level of knowledge, have high imagination, very high curiosity,and show moderate empathy."
+    },
+    "24": {
+        "type": "Reading for knowledge exploration",
+        "description": "I'm  reading for knowledge exploration.I'm a 42-year-old male,from the upper-middle class,with an educational background in PhD in economics.My personality traits are systematic, critical thinker, patient.I possess a very high level of knowledge, have moderate imagination, high curiosity,and show moderate empathy."
+    },
+    "25": {
+        "type": "Reading for knowledge exploration",
+        "description": "I'm  reading for knowledge exploration.I'm a 19-year-old female,from the working class,with an educational background in college student (education major).My personality traits are motivated, empathetic, structured.I possess a moderate level of knowledge, have moderate imagination, high curiosity,and show high empathy."
+    },
+    "26": {
+        "type": "Reading for knowledge exploration",
+        "description": "I'm  reading for knowledge exploration.I'm a 50-year-old male,from the upper class,with an educational background in executive MBA.My personality traits are disciplined, pragmatic, strategic.I possess a very high level of knowledge, have low imagination, moderate curiosity,and show moderate empathy."
+    },
+    "27": {
+        "type": "Reading for knowledge exploration",
+        "description": "I'm  reading for knowledge exploration.I'm a 31-year-old female,from the middle class,with an educational background in bachelor’s in psychology.My personality traits are reflective, empathetic, organized.I possess a high level of knowledge, have moderate imagination, high curiosity,and show very high empathy."
+    },
+    "28": {
+        "type": "Reading for knowledge exploration",
+        "description": "I'm  reading for knowledge exploration.I'm a 39-year-old male,from the upper-middle class,with an educational background in PhD in mechanical engineering.My personality traits are precise, methodical, reserved.I possess a very high level of knowledge, have moderate imagination, high curiosity,and show low empathy."
+    },
+    "29": {
+        "type": "Reading for knowledge exploration",
+        "description": "I'm  reading for knowledge exploration.I'm a 24-year-old male,from the working class,with an educational background in bachelor’s in computer science.My personality traits are focused, logical, curious.I possess a moderate level of knowledge, have moderate imagination, very high curiosity,and show moderate empathy."
+    },
+    "30": {
+        "type": "Reading for knowledge exploration",
+        "description": "I'm  reading for knowledge exploration.I'm a 48-year-old female,from the middle class,with an educational background in master’s in education.My personality traits are dedicated, structured, compassionate.I possess a high level of knowledge, have moderate imagination, moderate curiosity,and show very high empathy."
+    },
+    "31": {
+        "type": "Reading for knowledge exploration",
+        "description": "I'm  reading for knowledge exploration.I'm a 27-year-old male,from the lower-middle class,with an educational background in bachelor’s in finance.My personality traits are ambitious, disciplined, rational.I possess a moderate level of knowledge, have low imagination, high curiosity,and show low empathy."
+    },
+    "32": {
+        "type": "Reading for knowledge exploration",
+        "description": "I'm  reading for knowledge exploration.I'm a 32-year-old female,from the upper-middle class,with an educational background in PhD in sociology.My personality traits are reflective, analytical, empathetic.I possess a very high level of knowledge, have high imagination, very high curiosity,and show very high empathy."
+    },
+    "33": {
+        "type": "Reading for knowledge exploration",
+        "description": "I'm  reading for knowledge exploration.I'm a 22-year-old male,from the middle class,with an educational background in bachelor’s in philosophy.My personality traits are curious, introspective, patient.I possess a moderate level of knowledge, have high imagination, very high curiosity,and show moderate empathy."
+    },
+    "34": {
+        "type": "Reading for knowledge exploration",
+        "description": "I'm  reading for knowledge exploration.I'm a 44-year-old female,from the upper class,with an educational background in PhD in medicine.My personality traits are rigorous, decisive, compassionate.I possess a very high level of knowledge, have moderate imagination, high curiosity,and show high empathy."
+    },
+    "35": {
+        "type": "Reading for knowledge exploration",
+        "description": "I'm  reading for knowledge exploration.I'm a 30-year-old male,from the working class,with an educational background in associate degree (mechanical technology).My personality traits are practical, curious, steady.I possess a moderate level of knowledge, have low imagination, high curiosity,and show moderate empathy."
+    },
+    "36": {
+        "type": "Reading for knowledge exploration",
+        "description": "I'm  reading for knowledge exploration.I'm a 56-year-old female,from the middle class,with an educational background in bachelor’s in history.My personality traits are reflective, systematic, analytical.I possess a high level of knowledge, have moderate imagination, moderate curiosity,and show moderate empathy."
+    },
+    "37": {
+        "type": "Reading for knowledge exploration",
+        "description": "I'm  reading for knowledge exploration.I'm a 41-year-old male,from the upper-middle class,with an educational background in master’s in public policy.My personality traits are rational, curious, empathetic.I possess a high level of knowledge, have moderate imagination, high curiosity,and show high empathy."
+    },
+    "38": {
+        "type": "Reading for knowledge exploration",
+        "description": "I'm  reading for knowledge exploration.I'm a 26-year-old female,from the lower-middle class,with an educational background in bachelor’s in architecture.My personality traits are creative, disciplined, detail-oriented.I possess a moderate level of knowledge, have high imagination, high curiosity,and show moderate empathy."
+    },
+    "39": {
+        "type": "Reading for knowledge exploration",
+        "description": "I'm  reading for knowledge exploration.I'm a 47-year-old male,from the upper class,with an educational background in PhD in data science.My personality traits are analytical, focused, introverted.I possess a very high level of knowledge, have moderate imagination, high curiosity,and show low empathy."
+    },
+    "40": {
+        "type": "Reading for knowledge exploration",
+        "description": "I'm  reading for knowledge exploration.I'm a 33-year-old female,from the middle class,with an educational background in bachelor’s in law.My personality traits are systematic, curious, rational.I possess a high level of knowledge, have moderate imagination, high curiosity,and show moderate empathy."
+    },
+    "41": {
+        "type": "Reading for task driven",
+        "description": "I'm  reading for task driven.I'm a 24-year-old female,from the middle class,with an educational background in undergraduate in computer science.My personality traits are analytical, focused, pragmatic.I possess a high in technical fields, moderate in humanities level of knowledge, have moderate imagination, high curiosity,and show medium empathy."
+    },
+    "42": {
+        "type": "Reading for task driven",
+        "description": "I'm  reading for task driven.I'm a 31-year-old male,from the upper-middle class,with an educational background in MBA, business management.My personality traits are goal-oriented, decisive, strategic.I possess a high in economics and management level of knowledge, have low imagination, medium curiosity,and show medium-low empathy."
+    },
+    "43": {
+        "type": "Reading for task driven",
+        "description": "I'm  reading for task driven.I'm a 27-year-old female,from the middle class,with an educational background in graduate student in public health.My personality traits are organized, responsible, conscientious.I possess a high in scientific research level of knowledge, have moderate imagination, high curiosity,and show high empathy."
+    },
+    "44": {
+        "type": "Reading for task driven",
+        "description": "I'm  reading for task driven.I'm a 42-year-old male,from the upper-middle class,with an educational background in PhD in mechanical engineering.My personality traits are systematic, critical, detail-oriented.I possess a expert level of knowledge, have medium imagination, high curiosity,and show low empathy."
+    },
+    "45": {
+        "type": "Reading for task driven",
+        "description": "I'm  reading for task driven.I'm a 35-year-old female,from the middle class,with an educational background in master’s degree in education.My personality traits are patient, reflective, structured.I possess a high in pedagogy and learning theory level of knowledge, have high imagination, high curiosity,and show high empathy."
+    },
+    "46": {
+        "type": "Reading for task driven",
+        "description": "I'm  reading for task driven.I'm a 50-year-old male,from the upper class,with an educational background in executive-level training, law background.My personality traits are rational, composed, authoritative.I possess a high in legal and administrative fields level of knowledge, have low imagination, medium curiosity,and show medium-low empathy."
+    },
+    "47": {
+        "type": "Reading for task driven",
+        "description": "I'm  reading for task driven.I'm a 22-year-old female,from the lower-middle class,with an educational background in college student in nursing.My personality traits are empathetic, diligent, cautious.I possess a developing level of knowledge, have moderate imagination, medium-high curiosity,and show very high empathy."
+    },
+    "48": {
+        "type": "Reading for task driven",
+        "description": "I'm  reading for task driven.I'm a 29-year-old male,from the middle class,with an educational background in bachelor’s in data science.My personality traits are precise, logical, introverted.I possess a high in data analysis level of knowledge, have medium-low imagination, high curiosity,and show low empathy."
+    },
+    "49": {
+        "type": "Reading for task driven",
+        "description": "I'm  reading for task driven.I'm a 40-year-old female,from the middle class,with an educational background in bachelor’s in accounting.My personality traits are meticulous, risk-averse, efficient.I possess a high in finance and management level of knowledge, have low imagination, medium curiosity,and show medium empathy."
+    },
+    "50": {
+        "type": "Reading for task driven",
+        "description": "I'm  reading for task driven.I'm a 33-year-old male,from the working class class,with an educational background in vocational diploma in electrical engineering.My personality traits are practical, persistent, observant.I possess a moderate-high in technical repair and systems level of knowledge, have low imagination, medium curiosity,and show medium empathy."
+    },
+    "51": {
+        "type": "Reading for task driven",
+        "description": "I'm  reading for task driven.I'm a 46-year-old female,from the upper-middle class,with an educational background in PhD in sociology.My personality traits are reflective, analytical, compassionate.I possess a expert in social systems and theory level of knowledge, have high imagination, very high curiosity,and show very high empathy."
+    },
+    "52": {
+        "type": "Reading for task driven",
+        "description": "I'm  reading for task driven.I'm a 25-year-old male,from the lower-middle class,with an educational background in undergraduate in logistics.My personality traits are disciplined, methodical, realistic.I possess a moderate level of knowledge, have low imagination, medium curiosity,and show medium empathy."
+    },
+    "53": {
+        "type": "Reading for task driven",
+        "description": "I'm  reading for task driven.I'm a 38-year-old female,from the middle class,with an educational background in master’s in environmental science.My personality traits are systemic thinker, conscientious, proactive.I possess a high level of knowledge, have medium imagination, high curiosity,and show high empathy."
+    },
+    "54": {
+        "type": "Reading for task driven",
+        "description": "I'm  reading for task driven.I'm a 28-year-old male,from the middle class,with an educational background in bachelor’s in architecture.My personality traits are creative, disciplined, adaptive.I possess a high in design and technology level of knowledge, have very high imagination, high curiosity,and show medium empathy."
+    },
+    "55": {
+        "type": "Reading for task driven",
+        "description": "I'm  reading for task driven.I'm a 36-year-old female,from the middle class,with an educational background in bachelor’s in information systems.My personality traits are structured, efficient, analytical.I possess a high level of knowledge, have medium imagination, high curiosity,and show medium empathy."
+    },
+    "56": {
+        "type": "Reading for task driven",
+        "description": "I'm  reading for task driven.I'm a 23-year-old male,from the working class class,with an educational background in technical school graduate, mechanical repair.My personality traits are hands-on, patient, practical.I possess a moderate level of knowledge, have low imagination, medium curiosity,and show medium-low empathy."
+    },
+    "57": {
+        "type": "Reading for task driven",
+        "description": "I'm  reading for task driven.I'm a 44-year-old female,from the upper-middle class,with an educational background in MD in internal medicine.My personality traits are precise, caring, decisive.I possess a expert level of knowledge, have low imagination, medium-high curiosity,and show very high empathy."
+    },
+    "58": {
+        "type": "Reading for task driven",
+        "description": "I'm  reading for task driven.I'm a 30-year-old male,from the middle class,with an educational background in bachelor’s in journalism.My personality traits are inquisitive, articulate, rational.I possess a high in media and communication level of knowledge, have high imagination, very high curiosity,and show high empathy."
+    },
+    "59": {
+        "type": "Reading for task driven",
+        "description": "I'm  reading for task driven.I'm a 47-year-old male,from the upper class,with an educational background in PhD in economics.My personality traits are rational, methodical, critical.I possess a expert level of knowledge, have medium imagination, high curiosity,and show medium empathy."
+    },
+    "60": {
+        "type": "Reading for task driven",
+        "description": "I'm  reading for task driven.I'm a 26-year-old female,from the middle class,with an educational background in graduate student in UX design.My personality traits are creative, empathetic, research-minded.I possess a high level of knowledge, have very high imagination, very high curiosity,and show very high empathy."
+    },
+    "61": {
+        "type": "Reading for escaping bad emotion",
+        "description": "I'm  reading for escaping bad emotion.I'm a 17-year-old female,from the middle class class,with an educational background in high school student.My personality traits are introverted, sensitive, daydreamer.I possess a moderate level of knowledge, have high imagination, moderate curiosity,and show high empathy."
+    },
+    "62": {
+        "type": "Reading for escaping bad emotion",
+        "description": "I'm  reading for escaping bad emotion.I'm a 24-year-old male,from the lower middle class class,with an educational background in college dropout.My personality traits are withdrawn, melancholic, artistic.I possess a moderate level of knowledge, have very high imagination, moderate curiosity,and show high empathy."
+    },
+    "63": {
+        "type": "Reading for escaping bad emotion",
+        "description": "I'm  reading for escaping bad emotion.I'm a 32-year-old female,from the working class class,with an educational background in technical diploma.My personality traits are realistic, tired, seeking comfort.I possess a moderate level of knowledge, have medium imagination, low curiosity,and show high empathy."
+    },
+    "64": {
+        "type": "Reading for escaping bad emotion",
+        "description": "I'm  reading for escaping bad emotion.I'm a 28-year-old non-binary,from the upper middle class class,with an educational background in master’s degree in humanities.My personality traits are emotionally intense, introspective, creative.I possess a high level of knowledge, have very high imagination, high curiosity,and show very high empathy."
+    },
+    "65": {
+        "type": "Reading for escaping bad emotion",
+        "description": "I'm  reading for escaping bad emotion.I'm a 40-year-old male,from the middle class class,with an educational background in bachelor’s degree in business.My personality traits are stressed, responsible, repressed emotions.I possess a high level of knowledge, have medium imagination, moderate curiosity,and show moderate empathy."
+    },
+    "66": {
+        "type": "Reading for escaping bad emotion",
+        "description": "I'm  reading for escaping bad emotion.I'm a 22-year-old female,from the lower class class,with an educational background in high school graduate.My personality traits are romantic, escapist, sensitive.I possess a low level of knowledge, have high imagination, moderate curiosity,and show high empathy."
+    },
+    "67": {
+        "type": "Reading for escaping bad emotion",
+        "description": "I'm  reading for escaping bad emotion.I'm a 30-year-old male,from the working class class,with an educational background in vocational school.My personality traits are quiet, reserved, avoids confrontation.I possess a moderate level of knowledge, have medium imagination, low curiosity,and show moderate empathy."
+    },
+    "68": {
+        "type": "Reading for escaping bad emotion",
+        "description": "I'm  reading for escaping bad emotion.I'm a 19-year-old female,from the upper class class,with an educational background in college student (arts major).My personality traits are idealistic, emotional, introspective.I possess a high level of knowledge, have very high imagination, high curiosity,and show very high empathy."
+    },
+    "69": {
+        "type": "Reading for escaping bad emotion",
+        "description": "I'm  reading for escaping bad emotion.I'm a 27-year-old male,from the middle class class,with an educational background in bachelor’s degree in computer science.My personality traits are anxious, perfectionist, socially awkward.I possess a high level of knowledge, have medium imagination, high curiosity,and show moderate empathy."
+    },
+    "70": {
+        "type": "Reading for escaping bad emotion",
+        "description": "I'm  reading for escaping bad emotion.I'm a 35-year-old female,from the middle class class,with an educational background in bachelor’s degree in education.My personality traits are caring, empathetic, emotionally drained.I possess a high level of knowledge, have high imagination, moderate curiosity,and show very high empathy."
+    },
+    "71": {
+        "type": "Reading for escaping bad emotion",
+        "description": "I'm  reading for escaping bad emotion.I'm a 45-year-old male,from the working class class,with an educational background in high school graduate.My personality traits are lonely, nostalgic, sentimental.I possess a moderate level of knowledge, have medium imagination, low curiosity,and show high empathy."
+    },
+    "72": {
+        "type": "Reading for escaping bad emotion",
+        "description": "I'm  reading for escaping bad emotion.I'm a 26-year-old female,from the lower middle class class,with an educational background in bachelor’s degree in literature.My personality traits are introverted, dreamy, self-reflective.I possess a high level of knowledge, have very high imagination, high curiosity,and show high empathy."
+    },
+    "73": {
+        "type": "Reading for escaping bad emotion",
+        "description": "I'm  reading for escaping bad emotion.I'm a 50-year-old male,from the upper middle class class,with an educational background in PhD in economics.My personality traits are stoic, burned-out, detached.I possess a very high level of knowledge, have medium imagination, high curiosity,and show moderate empathy."
+    },
+    "74": {
+        "type": "Reading for escaping bad emotion",
+        "description": "I'm  reading for escaping bad emotion.I'm a 21-year-old male,from the lower class class,with an educational background in university student (engineering).My personality traits are socially anxious, overthinker, sensitive.I possess a moderate level of knowledge, have high imagination, high curiosity,and show high empathy."
+    },
+    "75": {
+        "type": "Reading for escaping bad emotion",
+        "description": "I'm  reading for escaping bad emotion.I'm a 37-year-old female,from the upper middle class class,with an educational background in MBA.My personality traits are ambitious yet lonely, escapist through fiction.I possess a high level of knowledge, have medium imagination, moderate curiosity,and show moderate empathy."
+    },
+    "76": {
+        "type": "Reading for escaping bad emotion",
+        "description": "I'm  reading for escaping bad emotion.I'm a 33-year-old male,from the working class class,with an educational background in community college.My personality traits are emotionally repressed, introspective at night.I possess a moderate level of knowledge, have medium imagination, low curiosity,and show moderate empathy."
+    },
+    "77": {
+        "type": "Reading for escaping bad emotion",
+        "description": "I'm  reading for escaping bad emotion.I'm a 29-year-old female,from the middle class class,with an educational background in bachelor’s degree in psychology.My personality traits are empathetic, emotionally sensitive, analytical.I possess a high level of knowledge, have high imagination, high curiosity,and show very high empathy."
+    },
+    "78": {
+        "type": "Reading for escaping bad emotion",
+        "description": "I'm  reading for escaping bad emotion.I'm a 60-year-old female,from the retired, middle class class,with an educational background in college graduate.My personality traits are nostalgic, lonely, gentle.I possess a moderate level of knowledge, have medium imagination, low curiosity,and show high empathy."
+    },
+    "79": {
+        "type": "Reading for escaping bad emotion",
+        "description": "I'm  reading for escaping bad emotion.I'm a 23-year-old male,from the lower middle class class,with an educational background in bachelor’s degree in design.My personality traits are creative, anxious, sensitive to beauty.I possess a moderate level of knowledge, have very high imagination, high curiosity,and show high empathy."
+    },
+    "80": {
+        "type": "Reading for escaping bad emotion",
+        "description": "I'm  reading for escaping bad emotion.I'm a 42-year-old female,from the working class class,with an educational background in high school graduate.My personality traits are overwhelmed, emotionally exhausted, kind.I possess a low level of knowledge, have medium imagination, low curiosity,and show very high empathy."
+    },
+    "81": {
+        "type": "Reading for social or aesthetic",
+        "description": "I'm  reading for social or aesthetic.I'm a 24-year-old female,from the urban middle class class,with an educational background in bachelor in art history.My personality traits are expressive, aesthetic, reflective.I possess a high in humanities and visual arts level of knowledge, have high imagination, medium curiosity,and show high empathy."
+    },
+    "82": {
+        "type": "Reading for social or aesthetic",
+        "description": "I'm  reading for social or aesthetic.I'm a 32-year-old male,from the upper middle class class,with an educational background in master in cultural studies.My personality traits are confident, analytical, socially engaged.I possess a very high in literature and cultural theory level of knowledge, have medium-high imagination, high curiosity,and show medium empathy."
+    },
+    "83": {
+        "type": "Reading for social or aesthetic",
+        "description": "I'm  reading for social or aesthetic.I'm a 19-year-old female,from the student class class,with an educational background in undergraduate in foreign languages.My personality traits are romantic, sensitive, idealistic.I possess a moderate level of knowledge, have very high imagination, high curiosity,and show very high empathy."
+    },
+    "84": {
+        "type": "Reading for social or aesthetic",
+        "description": "I'm  reading for social or aesthetic.I'm a 45-year-old female,from the upper class class,with an educational background in PhD in comparative literature.My personality traits are cultured, articulate, perfectionist.I possess a very high level of knowledge, have medium imagination, high curiosity,and show medium empathy."
+    },
+    "85": {
+        "type": "Reading for social or aesthetic",
+        "description": "I'm  reading for social or aesthetic.I'm a 28-year-old male,from the creative professional class,with an educational background in bachelor in design.My personality traits are introspective, stylish, emotionally aware.I possess a high in design and narrative aesthetics level of knowledge, have very high imagination, medium-high curiosity,and show high empathy."
+    },
+    "86": {
+        "type": "Reading for social or aesthetic",
+        "description": "I'm  reading for social or aesthetic.I'm a 37-year-old female,from the upper middle class class,with an educational background in MBA with literature minor.My personality traits are charismatic, intellectual, self-disciplined.I possess a high level of knowledge, have medium imagination, medium-high curiosity,and show medium empathy."
+    },
+    "87": {
+        "type": "Reading for social or aesthetic",
+        "description": "I'm  reading for social or aesthetic.I'm a 22-year-old male,from the student class,with an educational background in undergraduate in film studies.My personality traits are creative, passionate, communicative.I possess a moderate-high level of knowledge, have very high imagination, high curiosity,and show high empathy."
+    },
+    "88": {
+        "type": "Reading for social or aesthetic",
+        "description": "I'm  reading for social or aesthetic.I'm a 51-year-old female,from the upper middle class class,with an educational background in bachelor in philosophy.My personality traits are wise, reflective, emotionally balanced.I possess a high level of knowledge, have medium-high imagination, medium curiosity,and show high empathy."
+    },
+    "89": {
+        "type": "Reading for social or aesthetic",
+        "description": "I'm  reading for social or aesthetic.I'm a 27-year-old non-binary,from the freelancer class,with an educational background in bachelor in visual communication.My personality traits are open-minded, expressive, experimental.I possess a medium-high level of knowledge, have very high imagination, very high curiosity,and show medium-high empathy."
+    },
+    "90": {
+        "type": "Reading for social or aesthetic",
+        "description": "I'm  reading for social or aesthetic.I'm a 40-year-old male,from the academic class,with an educational background in PhD in linguistics.My personality traits are precise, thoughtful, observant.I possess a very high level of knowledge, have medium imagination, high curiosity,and show medium empathy."
+    },
+    "91": {
+        "type": "Reading for social or aesthetic",
+        "description": "I'm  reading for social or aesthetic.I'm a 30-year-old female,from the creative middle class class,with an educational background in master in architecture.My personality traits are aesthetic, sensitive, intuitive.I possess a high level of knowledge, have very high imagination, medium curiosity,and show high empathy."
+    },
+    "92": {
+        "type": "Reading for social or aesthetic",
+        "description": "I'm  reading for social or aesthetic.I'm a 26-year-old male,from the lower middle class class,with an educational background in bachelor in journalism.My personality traits are outspoken, social, perceptive.I possess a moderate-high level of knowledge, have medium imagination, high curiosity,and show high empathy."
+    },
+    "93": {
+        "type": "Reading for social or aesthetic",
+        "description": "I'm  reading for social or aesthetic.I'm a 35-year-old female,from the middle class class,with an educational background in bachelor in Chinese literature.My personality traits are empathetic, poetic, calm.I possess a high in literature level of knowledge, have very high imagination, medium curiosity,and show very high empathy."
+    },
+    "94": {
+        "type": "Reading for social or aesthetic",
+        "description": "I'm  reading for social or aesthetic.I'm a 42-year-old male,from the upper middle class class,with an educational background in master in art management.My personality traits are tasteful, strategic, cultured.I possess a high level of knowledge, have medium imagination, medium-high curiosity,and show medium empathy."
+    },
+    "95": {
+        "type": "Reading for social or aesthetic",
+        "description": "I'm  reading for social or aesthetic.I'm a 23-year-old female,from the student class,with an educational background in bachelor in media and communication.My personality traits are expressive, optimistic, talkative.I possess a moderate level of knowledge, have medium-high imagination, high curiosity,and show high empathy."
+    },
+    "96": {
+        "type": "Reading for social or aesthetic",
+        "description": "I'm  reading for social or aesthetic.I'm a 48-year-old male,from the upper class class,with an educational background in bachelor in law.My personality traits are authoritative, intellectual, composed.I possess a high level of knowledge, have medium imagination, medium curiosity,and show medium-low empathy."
+    },
+    "97": {
+        "type": "Reading for social or aesthetic",
+        "description": "I'm  reading for social or aesthetic.I'm a 34-year-old female,from the creative industry worker class,with an educational background in bachelor in fashion design.My personality traits are artistic, bold, empathetic.I possess a medium-high level of knowledge, have very high imagination, medium curiosity,and show high empathy."
+    },
+    "98": {
+        "type": "Reading for social or aesthetic",
+        "description": "I'm  reading for social or aesthetic.I'm a 29-year-old male,from the middle class class,with an educational background in bachelor in sociology.My personality traits are observant, critical, reflective.I possess a medium-high level of knowledge, have medium imagination, very high curiosity,and show medium-high empathy."
+    },
+    "99": {
+        "type": "Reading for social or aesthetic",
+        "description": "I'm  reading for social or aesthetic.I'm a 21-year-old female,from the student class,with an educational background in bachelor in creative writing.My personality traits are dreamy, emotional, imaginative.I possess a moderate-high level of knowledge, have very high imagination, high curiosity,and show very high empathy."
+    },
+    "100": {
+        "type": "Reading for social or aesthetic",
+        "description": "I'm  reading for social or aesthetic.I'm a 55-year-old female,from the retired upper middle class class,with an educational background in master in art education.My personality traits are graceful, thoughtful, nurturing.I possess a high level of knowledge, have medium-high imagination, medium curiosity,and show very high empathy."
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "premise": "A retired private investigator, Jack, is forced to return to his old profession when his estranged daughter is kidnapped, and he is given a cryptic message from the kidnapper.",
+    "setting": "A gritty coastal city with a criminal underworld, dim-lit alleyways, and seedy nightclubs.",
+    "characters": [
+        {
+            "Jack Lawson": "A hardened ex-private investigator in his mid-40s, who is trying to put his past behind him."
+        },
+        {
+            "Eliza Lawson": "Jack's estranged daughter, a young woman who has fallen into the wrong crowd."
+        },
+        {
+            "Vincent Marlowe": "A mysterious criminal figure who may have information about Eliza’s disappearance."
+        },
+        {
+            "Rita Blackwood": "A former associate of Jack's who has a complicated relationship with him."
+        },
+        {
+            "Detective Claire Moore": "A determined detective who is reluctantly forced to team up with Jack."
+        }
+    ]
+}

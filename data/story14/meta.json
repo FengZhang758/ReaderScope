@@ -1,0 +1,21 @@
+{
+    "premise": "A team of archaeologists uncovers an ancient temple in the jungle that holds the key to an ancient civilization’s downfall, but releasing its secrets may bring about the same fate for them.",
+    "setting": "A dense, overgrown jungle in Central America, with a mysterious, hidden temple at its heart.",
+    "characters": [
+        {
+            "Dr. Emily Hayes": "A passionate archaeologist who is determined to unlock the temple's secrets."
+        },
+        {
+            "Dr. Lucas Donovan": "A pragmatic archaeologist who is more concerned about the safety of the team."
+        },
+        {
+            "Carla Vasquez": "A local guide who knows the legends of the temple but refuses to venture near it."
+        },
+        {
+            "Raj Patel": "A tech expert who uncovers ancient artifacts that hint at a deadly curse."
+        },
+        {
+            "Kara Moore": "An experienced survivalist who is skeptical of the supernatural events surrounding the temple."
+        }
+    ]
+}

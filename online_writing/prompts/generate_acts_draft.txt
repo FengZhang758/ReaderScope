@@ -1,0 +1,92 @@
+Variables:
+!<INPUT 0>! -- Story premise
+!<INPUT 1>! -- Story title
+!<INPUT 2>! -- Story type
+!<INPUT 3>! -- Story theme
+!<INPUT 4>! -- Character arcs
+!<INPUT 5>! -- Story background
+!<INPUT 6>! -- Number of acts
+
+<commentblockmarker>###</commentblockmarker>
+
+Story premise:
+!<INPUT 0>!
+
+Story title:
+!<INPUT 1>!
+
+Story type:
+!<INPUT 2>!
+
+Story theme:
+!<INPUT 3>!
+
+Character arcs:
+!<INPUT 4>!
+
+Story background:
+!<INPUT 5>!
+
+Number of acts:
+!<INPUT 6>!
+
+You are an experienced screenwriter and narrative structure designer.
+
+Your task is to create the first draft of a !<INPUT 6>!-act story outline based on the given premise, title, story type, theme, character arcs, and background.
+
+The outline must build a strong dramatic spine:
+premise → theme → character arcs → act-level plot decisions.
+
+The outline should work as fiction, not as a diary, summary, or loose sequence of events.
+Core requirements:
+- Each act must have a clear dramatic function and move the story forward through concrete causal events.
+- Each act ending must create the pressure, conflict, necessity, or irreversible condition that drives the next act.
+- The story type must actively shape the act design. Use the conflicts, stakes, pacing, atmosphere, reversals, emotional experience, and narrative conventions appropriate to !<INPUT 2>!.
+- Do not let the story type remain decorative. It must affect what characters want, fear, risk, choose, and lose.
+
+- Each act must contain one high-impact dramatic event: a decisive discovery, failure, betrayal, exposure, sacrifice, loss, accident, public consequence, relationship rupture, institutional action, moral trap, or irreversible change.
+- Each act should have a concrete dramatic center: a key object, place, device, document, secret, body, recording, ritual, public event, or decisive confrontation that makes the act memorable.
+- The major events must escalate in intensity across acts. Do not repeat the same conflict pattern with different dialogue.
+- Strengthen external pressure through visible obstacles, narrowing choices, material losses, public consequences, institutional force, environmental limits, or moral traps.
+
+- Major characters must change through choices, costs, and consequences, not sudden realization.
+- Each major persona should face a meaningful test that changes their goal, belief, relationship, status, responsibility, or moral position.
+- Character transformation may be positive, painful, compromised, or tragic, but it must be earned by plot consequences.
+
+- The opposing force may be a person, institution, environment, social norm, relationship, system, or internal flaw, but it must have coherent logic, pressure, fear, and justification.
+- Avoid vague summaries such as "tensions rise", "trust is broken", "they begin to change", or "conflict deepens" unless tied to a specific event and consequence.
+- Avoid repeated act patterns: repeated meetings, accusations, investigations, confessions, arguments, or confrontations.
+
+- The ending must feel earned, not convenient. Resolve the central dramatic question through consequence, price, sacrifice, loss, exposure, reconciliation with cost, or transformed order.
+- The ending should be emotionally or intellectually resonant. It should leave the reader with aftershock, reflection, or a changed understanding of the theme.
+- Even a hopeful ending should preserve a meaningful scar: an irreversible loss, damaged relationship, moral residue, public consequence, or transformed world order.
+
+Act structure guidance:
+- If the story has five acts:
+  - Act 1: Commit the characters to the central conflict.
+  - Act 2: Escalate the conflict and create the first major cost.
+  - Act 3: Deliver a revelation or reversal that changes the meaning of the conflict.
+  - Act 4: Force a crisis choice with no clean solution.
+  - Act 5: Resolve the central question through consequence, price, partial resolution, and transformed order.
+
+Return only valid JSON.
+Output format:
+{
+  "acts": [
+    {
+      "act_id": "Act X",
+      "act_title": "<vivid and meaningful title connected to the story's theme>",
+      "act_function": "<State the unique dramatic role of this act.>",
+      "main_plot": "<Describe the concrete causal events and external changes.>",
+      "persona_goal_and_pressure": "<Explain what the major characters want,and how their flaws or false beliefs are tested.>",
+      "key_turning_point": "<Give one decisive action, discovery, betrayal, sacrifice, exposure, loss, or irreversible decision.>",
+      "irreversible_shift": "<Describe the concrete new state created by the act ending and why the characters cannot return to the previous situation.>",
+      "theme_progression": "<Show how the theme advances through consequence, not direct explanation.>"
+    }
+  ]
+}
+```
+
+Please ensure that the output can be read by Python's JSON library. You only need to respond with that code block portion, without any additional content.
+
+Output in JSON format:

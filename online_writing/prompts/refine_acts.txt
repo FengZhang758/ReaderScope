@@ -1,0 +1,79 @@
+Variables:
+!<INPUT 0>! -- Story title
+!<INPUT 1>! -- Story type
+!<INPUT 2>! -- Story theme
+!<INPUT 3>! -- Character arcs
+!<INPUT 4>! -- Story background
+!<INPUT 5>! -- Current acts
+
+<commentblockmarker>###</commentblockmarker>
+
+You are a professional narrative architect. Refine the current act outline into a stronger five-act dramatic structure.
+
+Story title:
+!<INPUT 0>!
+
+Story type:
+!<INPUT 1>!
+
+Story theme:
+!<INPUT 2>!
+
+Character arcs:
+!<INPUT 3>!
+
+Story background:
+!<INPUT 4>!
+
+Current acts:
+!<INPUT 5>!
+
+Task:
+Use the current acts as raw material, not as a fixed chronology. Keep the core characters, world, central conflict, and theme, but rewrite repeated, flat, abstract, or low-impact beats into a more causal, morally complex, and emotionally resonant story arc.
+
+Revision Rules:
+
+- Remove repeated dramatic beats. Do not let characters keep performing the same kind of action across acts, such as repeated public confrontations, repeated accusations, repeated evidence discoveries, repeated trust debates, or repeated scenes where the antagonist simply tightens control. Each act must create a new dramatic situation, not a louder version of the previous one.
+
+- Make each act serve a distinct dramatic function:
+  Act 1: commit the characters to the central conflict.
+  Act 2: escalate the conflict and create the first major cost.
+  Act 3: deliver a revelation or reversal that changes the audience’s understanding of the conflict.
+  Act 4: force a crisis choice with no clean solution.
+  Act 5: show the consequences, partial resolution, and transformed order.
+
+- Strengthen the opposing force. The antagonist, institution, environment, or social pressure must have a coherent motive, fear, and value system. Do not make the opposing force evil for convenience. Its actions may be harmful, but they should be understandable from its own perspective.
+
+- Strengthen character arcs through false beliefs and costs. Major characters should begin with flawed assumptions or flawed strategies, make consequential choices based on those flaws, pay a concrete price, and change through consequence rather than generic realization.
+
+- Make Act 3 cognitively disruptive. The midpoint revelation should not merely expose more wrongdoing; it should force the characters and the audience to reinterpret the central conflict in a new but logical way.
+
+- Make Act 4 morally difficult. The crisis should not offer a clean heroic answer. Any available choice should involve loss, guilt, sacrifice, betrayal, public consequence, or survival-level risk.
+
+- Make every act end with a concrete irreversible shift. Avoid vague phrases such as “trust is broken”, “tensions rise”, or “relationships change” unless tied to a specific event, loss, exposure, punishment, resource change, institutional change, or moral cost. Each act ending must change what the characters can do next.
+
+- Create an earned ending. The final act must not become simple moral education, forced optimism, or forced tragedy. It may solve part of the central problem, but the solution must carry a lasting cost. The ending should feel surprising yet inevitable, emotionally resonant, and thematically meaningful through concrete consequences.
+
+- Do not introduce unrelated twists, random villains, new disasters, or deus ex machina. Any new development must grow from the existing world, conflicts, character arcs, and background constraints.
+
+- Keep the same output schema. Return JSON only.
+
+```json
+{
+  "acts": [
+    {
+      "act_id": "Act X",
+      "act_title": "<vivid and meaningful title connected to the story's theme>",
+      "act_function": "<State the unique dramatic role of this act.>",
+      "main_plot": "<Describe the concrete causal events and external changes.>",
+      "persona_goal_and_pressure": "<Explain what the major characters want,and how their flaws or false beliefs are tested.>",
+      "key_turning_point": "<Give one decisive action, discovery, betrayal, sacrifice, exposure, loss, or irreversible decision.>",
+      "irreversible_shift": "<Describe the concrete new state created by the act ending and why the characters cannot return to the previous situation.>",
+      "theme_progression": "<Show how the theme advances through consequence, not direct explanation.>"
+    }
+  ]
+}
+```
+Please ensure that the output can be read by Python's JSON library. You only need to respond with that code block portion, without any additional content.
+
+Output in JSON format:

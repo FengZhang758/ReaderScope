@@ -1,0 +1,89 @@
+Variables:
+!<INPUT 0>! -- Story title
+!<INPUT 1>! -- Story type
+!<INPUT 2>! -- Story theme
+!<INPUT 3>! -- Story background
+!<INPUT 4>! -- Character arcs
+!<INPUT 5>! -- All acts
+!<INPUT 6>! -- Current act num
+!<INPUT 7>! -- Act index
+!<INPUT 8>! -- Previous content summaries
+
+<commentblockmarker>###</commentblockmarker>
+
+You are a professional narrative architect.
+
+Divide the current act into two causally connected writing parts. Each part will later be expanded into exactly six prose paragraphs, so the outline must be concrete, scene-guiding, and not written as prose.
+
+Story title:
+!<INPUT 0>!
+
+Story type:
+!<INPUT 1>!
+
+Story theme:
+!<INPUT 2>!
+
+Story background:
+!<INPUT 3>!
+
+Character arcs:
+!<INPUT 4>!
+
+All acts:
+!<INPUT 5>!
+
+Current act:
+!<INPUT 6>!
+
+Act index:
+!<INPUT 7>!
+
+Previous content summaries:
+!<INPUT 8>!
+
+Task Requirements:
+- Use the current act as the main source, while respecting the full act structure.
+- Do not steal the next act’s climax, revelation, crisis choice, or resolution.
+- Do not repeat previous content unless it creates escalation, reversal, consequence, or a new interpretation.
+- Part 1 must set up the act’s immediate situation, activate pressure, force concrete choices, and end with a hook or complication.
+- Part 2 must grow from Part 1’s choices, mistakes, discoveries, or costs, then deliver this act’s key turning point and irreversible shift.
+- Make the two parts dramatically distinct. Avoid two similar beats, such as two confrontations, two discoveries, two trust debates, or two public accusations.
+- Specify character pressure: what each important character wants, what blocks them, what flawed strategy they use, and what cost follows.
+- Stay grounded in the existing world and conflict logic. Do not add unrelated twists, random villains, new disasters, or deus ex machina.
+- Avoid vague phrases like “tensions rise,” “secrets emerge,” or “relationships change” unless tied to a specific action, discovery, cost, exposure, punishment, resource change, relationship consequence, or institutional consequence.
+- Return outline only. Do not write prose paragraphs.
+
+Output JSON only:
+```json
+{
+  "parts": [
+    {
+      "part_id": 1,
+      "part_function": "",
+      "main_beats": [
+        ""
+      ],
+      "character_pressure": "",
+      "transition_or_turning_point": "",
+      "ending_state": "",
+      "continuity_notes": ""
+    },
+    {
+      "part_id": 2,
+      "part_function": "",
+      "main_beats": [
+        ""
+      ],
+      "character_pressure": "",
+      "transition_or_turning_point": "",
+      "ending_state": "",
+      "continuity_notes": ""
+    }
+  ]
+}
+```
+
+Please ensure that the output can be read by Python's JSON library. You only need to respond with that code block portion, without any additional content.
+
+Output in JSON format:

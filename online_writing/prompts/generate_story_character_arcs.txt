@@ -1,0 +1,66 @@
+Variables:
+!<INPUT 0>! -- Premise
+!<INPUT 1>! -- Characters
+!<INPUT 2>! -- Target story type
+!<INPUT 3>! -- Target story theme
+!<INPUT 4>! -- Target story background
+
+<commentblockmarker>###</commentblockmarker>
+
+Story premise:
+!<INPUT 0>!
+
+Story characters:
+!<INPUT 1>!
+
+Target story type:
+!<INPUT 2>!
+
+Target story theme:
+!<INPUT 3>!
+
+Target story background:
+!<INPUT 4>!
+
+You are an experienced fiction writer and character designer.
+
+Design strong and distinct character arcs for the major personas, based on the given premise, setting, story type, theme, background, and character information.
+
+Requirements:
+- Return one arc for each major persona only.
+- Each arc must serve the story theme, but each character must express the theme through a different conflict, flaw, pressure, choice, and ending.
+- Do not make all characters learn the same lesson, such as “trust others,” “accept connection,” or “work together.”
+- Show how each character changes through conflict, not just what role they play in the plot.
+
+Each arc should briefly include:
+- starting state
+- core desire
+- false belief / core flaw
+- main pressure
+- key choice
+- cost
+- endpoint change
+- thematic meaning
+
+Differentiation rules:
+- Give each persona a unique dramatic function and transformation path.
+- Avoid repeating the same flaw, same type of key choice, or same final realization across characters.
+- If a character cannot act directly, such as being frozen, absent, or dead, design them as legacy pressure, hidden influence, symbolic force, or moral consequence instead of forcing a full active arc.
+
+Antagonist / opposing force:
+- If present, make them morally coherent, with understandable values, fear, strategy, and justification.
+- The central conflict should be a clash of values, not good versus evil.
+
+Return the output strictly in the following JSON format:
+
+```json
+{
+  "character_arcs": {
+    "Persona Name": "<a concise but complete description of the character's starting state, core desire, flaw or false belief, main pressure, key choice, cost, endpoint change, and thematic meaning.>"
+  }
+}
+```
+
+Please ensure that the output can be read by Python's JSON library. You only need to respond with that code block portion, without any additional content.
+
+Output in JSON format:

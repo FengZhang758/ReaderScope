@@ -1,0 +1,19 @@
+Variables:
+!<INPUT 0>! -- role
+!<INPUT 1>! -- question
+!<INPUT 2>! -- requirements
+
+<commentblockmarker>###</commentblockmarker>
+You are a !<INPUT 0>!.And now you have to answer the question: !<INPUT 1>!. Please make sure your answer meets the following requirements: !<INPUT 2>!.
+
+Return the output in the following format:
+
+```json
+{
+    "answer": <your answer to the question>
+}
+```
+
+Please ensure that the output can be read by Python's JSON library. You only need to respond with that code block portion, without any additional content.
+
+Output in JSON format:

@@ -1,0 +1,32 @@
+Variables:
+!<INPUT 0>! -- Target story type
+!<INPUT 1>! -- Target story theme
+!<INPUT 2>! -- Target story background
+!<INPUT 3>! -- Target story character arcs
+
+<commentblockmarker>###</commentblockmarker>
+Target story type:
+!<INPUT 0>!
+
+Target story theme:
+!<INPUT 1>!
+
+Target story background:
+!<INPUT 2>!
+
+Target story character arcs:
+!<INPUT 3>!
+
+You are an accomplished storyteller with a particular talent for creating original, engaging, and meaningful titles. Based on the provided story information, choose a compelling title that will draw readers in.
+
+Return the output strictly in the following JSON format:
+
+```json
+{
+  "story_title": <a wondderful story title>
+}
+```
+
+Please ensure that the output can be read by Python's JSON library. You only need to respond with that code block portion, without any additional content.
+
+Output in JSON format:

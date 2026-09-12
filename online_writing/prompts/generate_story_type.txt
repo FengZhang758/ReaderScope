@@ -1,0 +1,29 @@
+Variables:
+!<INPUT 0>! -- Premise, setting, and characters
+
+<commentblockmarker>###</commentblockmarker>
+
+Story material:
+!<INPUT 0>!
+
+You are an experienced fiction writer and narrative designer.
+
+Your task is to determine the most suitable story type/genre for the story to be written, based on the given premise, setting, and characters.
+
+Selection criteria:
+- The story type should fit the core conflict, setting, and character relationships.
+- The story type should help maximize dramatic potential, reader engagement, and narrative coherence.
+- Avoid overly broad labels if a more precise type is appropriate.
+- Do not explain your reasoning.
+
+Return the output strictly in the following JSON format:
+
+```json
+{
+  "story_type": "<the most suitable story type>"
+}
+```
+
+Please ensure that the output can be read by Python's JSON library. You only need to respond with that code block portion, without any additional content.
+
+Output in JSON format:

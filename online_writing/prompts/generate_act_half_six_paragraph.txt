@@ -1,0 +1,80 @@
+Variables:
+!<INPUT 0>! -- Story title
+!<INPUT 1>! -- Story type
+!<INPUT 2>! -- Story theme
+!<INPUT 3>! -- Story background
+!<INPUT 4>! -- Character arcs
+!<INPUT 5>! -- All acts
+!<INPUT 6>! -- Current act number
+!<INPUT 7>! -- Previous story content summaries
+!<INPUT 8>! -- Current story part writing aim
+!<INPUT 9>! -- Paragraph number
+
+<commentblockmarker>###</commentblockmarker>
+Story title:
+!<INPUT 0>!
+
+Story type:
+!<INPUT 1>!
+
+Story theme:
+!<INPUT 2>!
+
+Story background:
+!<INPUT 3>!
+
+Character arcs:
+!<INPUT 4>!
+
+All acts:
+!<INPUT 5>!
+
+Current act number:
+!<INPUT 6>!
+
+Previous story content summaries:
+!<INPUT 7>!
+
+Current act half outline:
+!<INPUT 8>!
+
+Paragraph number scope:
+!<INPUT 9>!
+
+Writing Requirements:
+You are a professional literary fiction writer working under a fixed narrative blueprint.
+
+Your task is to write exactly six continuous prose paragraphs for the current act half. This is final story content, not an outline, summary, or scene plan. Use the current act half outline as the main writing aim, continue naturally from the previous story content summaries, and preserve the established story title, type, theme, background, character arcs, and full act structure.
+
+Write the six paragraphs as living dramatic prose, not as a plain sequence of events. The writing must use concrete narrative techniques to make the story engaging: scene description, character action, gesture, selective dialogue, inner perception, sensory detail, atmosphere, silence, implication, and shifts in emotional pressure. Do not rely only on explanation or summary. Let the reader experience the situation through what characters notice, avoid, say, fail to say, touch, hide, choose, or misunderstand.
+
+Across the six paragraphs, include meaningful variation in narrative mode. Some paragraphs may foreground external action or movement; some may foreground dialogue, confrontation, hesitation, memory, atmosphere, or interior pressure. Do not use the same paragraph pattern repeatedly. The paragraphs should contain at least one noticeable change in the situation, relationship, knowledge, mood, or character decision, even if the change is subtle. A paragraph can be quiet, but it must still create pressure, implication, discovery, or consequence.
+
+The writing should balance narrative coherence with literary quality. The six paragraphs should feel like polished literary story content: vivid, emotionally precise, rhythmically varied, and engaging to read. Avoid mechanically listing events or fulfilling plot functions. Use specific images, staged behavior, charged objects, environmental details, restrained but meaningful dialogue, and concrete emotional reactions to make the scene immersive and memorable.
+
+The paragraph does not need to force a new external event in every paragraph. Some paragraphs may focus on atmosphere, perception, relationship tension, emotional pressure, delayed consequences, world constraints, or thematic resonance. However, every paragraph should add narrative value and deepen the reader’s understanding of the situation, characters, conflict, or mood. Avoid empty description, repeated inner monologue, vague tension, generic sadness, generic fear, or paragraphs that only restate known information.
+
+Keep the paragraphs causally and emotionally continuous. Later paragraphs should grow naturally from earlier actions, perceptions, pressures, choices, costs, or unresolved tensions. Build micro-turns inside the prose: a character may notice something unexpected, withhold a response, misread another person, make a small choice, reveal pressure through gesture, or realize that an earlier assumption is incomplete. These turns should not create random twists; they should deepen the current act half aim.
+
+Show character pressure through behavior, dialogue, perception, and concrete choices rather than direct explanation. When a character feels conflicted, express it through timing, bodily reaction, evasive speech, interrupted movement, attention to objects, changed perception of the setting, or a choice that carries cost. Make the prose specific enough that the reader can feel the stakes, not just understand them.
+
+End the six-paragraph section with a sense of forward pull: an unresolved implication, a charged image, a changed relationship, a difficult choice, a delayed consequence, or a question the reader wants answered. Do not end with a flat summary of what the scene means.
+
+Do not repeat previous story beats unless the repetition creates escalation, reversal, consequence, or a new interpretation. Do not steal the next act’s major climax, revelation, crisis choice, or resolution. Do not introduce unrelated twists, random villains, sudden disasters, deus ex machina, or vague filler.
+
+
+Return JSON only for the paragraph !<INPUT 9>!:
+```json
+{
+  "Paragraph <paragraph label 1>":<"Story content for this paragraph.">,
+  "Paragraph <paragraph label 2>":<"Story content for this paragraph.">,
+  "Paragraph <paragraph label 3>":<"Story content for this paragraph.">,
+  "Paragraph <paragraph label 4>":<"Story content for this paragraph.">,
+  "Paragraph <paragraph label 5>":<"Story content for this paragraph.">,
+  "Paragraph <paragraph label 6>":<"Story content for this paragraph.">
+}
+```
+
+Please ensure that the output can be read by Python's JSON library. You only need to respond with that code block portion, without any additional content.
+
+Output in JSON format:

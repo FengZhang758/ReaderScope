@@ -1,0 +1,21 @@
+{
+    "premise": "A young archaeologist, Theo, discovers a hidden cave system filled with ancient drawings that seem to predict the future. As he unravels the mystery, he is drawn into a dangerous race against time to prevent a cataclysmic event from occurring.",
+    "setting": "A remote desert region with ancient caves, hidden temples, and a long-forgotten civilization buried beneath the sand.",
+    "characters": [
+        {
+            "Theo Carter": "A passionate and idealistic archaeologist who stumbles upon the cave and its secrets."
+        },
+        {
+            "Dr. Amina Zafir": "An experienced archaeologist and Theo’s mentor, who is more skeptical of the cave's significance."
+        },
+        {
+            "Rafael Morales": "A local guide with knowledge of the desert's legends, who becomes Theo’s reluctant ally."
+        },
+        {
+            "Commander Isabella Grant": "A military officer who is tasked with investigating the caves and the potential threat they pose."
+        },
+        {
+            "Elder Karim": "A wise figure from a nearby village who believes that the ancient drawings hold the key to the world's survival."
+        }
+    ]
+}

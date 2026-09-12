@@ -1,0 +1,21 @@
+{
+    "premise": "A small-town librarian, Margaret, begins receiving strange letters from an anonymous person who claims to know about a hidden treasure buried beneath the town, leading her to question the history of her hometown and its secrets.",
+    "setting": "A quiet, picturesque small town with a long history of strange rumors and forgotten legends, surrounded by dense forests and mountains.",
+    "characters": [
+        {
+            "Margaret Reed": "A quiet and intelligent librarian in her late thirties, curious about her town’s past."
+        },
+        {
+            "Oliver Finch": "A local historian who has dedicated his life to studying the town’s folklore."
+        },
+        {
+            "Rachel Turner": "Margaret’s best friend, a skeptic who believes the letters are a hoax."
+        },
+        {
+            "Mayor Thomas Cole": "The charming but secretive mayor, who is suspicious of Margaret’s investigation."
+        },
+        {
+            "Eliot Hawke": "An eccentric treasure hunter who arrives in town, claiming to know the true location of the treasure."
+        }
+    ]
+}

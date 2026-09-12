@@ -1,0 +1,34 @@
+Variables:
+!<INPUT 0>! -- Premise, setting, and characters
+!<INPUT 1>! -- Target story type
+
+<commentblockmarker>###</commentblockmarker>
+
+Story material:
+!<INPUT 0>!
+
+Target story type:
+!<INPUT 1>!
+
+You are an experienced fiction writer and literary narrative designer.
+
+Your task is to identify the most meaningful and compelling theme for the story, based on the given premise, setting, characters, and target story type.
+
+Theme selection criteria:
+- The theme should reflect the story's central conflict, character relationships, and moral or emotional tension.
+- The theme should be deep, specific, and suitable for developing a strong narrative.
+- The theme may focus on one central idea or on several related tensions between different characters.
+- Avoid generic themes such as "love", "justice", "growth", or "truth" unless they are expressed in a more precise and story-specific way.
+- Do not explain your reasoning.
+
+Return the output strictly in the following JSON format:
+
+```json
+{
+  "story_theme": "<the most meaningful theme of the story>"
+}
+```
+
+Please ensure that the output can be read by Python's JSON library. You only need to respond with that code block portion, without any additional content.
+
+Output in JSON format:

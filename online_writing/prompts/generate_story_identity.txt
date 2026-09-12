@@ -1,0 +1,40 @@
+Variables:
+!<INPUT 0>! -- Source digest
+!<INPUT 1>! -- Story core
+!<INPUT 2>! -- Character profiles
+!<INPUT 3>! -- World background
+
+<commentblockmarker>###</commentblockmarker>
+Create the story title, type, and themes.
+
+Source digest:
+!<INPUT 0>!
+
+Story core:
+!<INPUT 1>!
+
+Characters:
+!<INPUT 2>!
+
+World:
+!<INPUT 3>!
+
+Rules:
+- The title must be attractive as fiction, not a neutral report.
+- Use a concrete image, moral wound, contradiction, threat, or memorable pressure point.
+- Avoid flat titles that merely name the topic, chronology, or objective conflict.
+- story_type should name the strongest dramatic mode, such as psychological drama, mystery drama, social tragedy, chamber thriller, or redemption drama.
+- story_themes must be sharp tensions, not generic values. Use phrases like "truth versus belonging" or "control as a form of fear".
+- Prefer an identity that promises a dramatic story rather than a sandbox summary.
+
+Return JSON only:
+```json
+{
+  "story_title": "",
+  "story_type": "",
+  "story_themes": []
+}
+```
+Please ensure that the output can be read by Python's JSON library. You only need to respond with that code block portion, without any additional content.
+
+Output in JSON format:

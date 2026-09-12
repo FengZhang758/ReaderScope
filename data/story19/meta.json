@@ -1,0 +1,21 @@
+{
+    "premise": "A group of outcasts, each with a personal vendetta against a corrupt corporation, band together to carry out a heist that will expose the company’s darkest secrets to the world, but they soon realize that the corporation’s power goes far beyond their expectations.",
+    "setting": "A futuristic metropolis controlled by a powerful and shadowy corporation that manipulates both the government and the media.",
+    "characters": [
+        {
+            "Cassie Parker": "A former corporate insider turned hacker, who seeks revenge on the company that ruined her career."
+        },
+        {
+            "Jared Cross": "A former soldier with a deep hatred for the corporation after they betrayed his team."
+        },
+        {
+            "Sophia Nash": "A tech expert who has been living off-the-grid, hiding from the corporation’s surveillance."
+        },
+        {
+            "Dante Moore": "A smooth-talking con artist who uses his charm to manipulate others for the cause."
+        },
+        {
+            "Director Lyle Hayes": "The ruthless CEO of the corporation, whose crimes are hidden by layers of influence and control."
+        }
+    ]
+}

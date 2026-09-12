@@ -1,0 +1,44 @@
+Variables:
+!<INPUT 0>! -- Story acts outline
+!<INPUT 1>! -- Current writing act num
+!<INPUT 2>! -- Current writing act half aim
+!<INPUT 3>! -- Previous story content summaries
+!<INPUT 4>! -- Last act half content version
+!<INPUT 5>! -- Coarse-grained revision suggestion for last act half content
+
+<commentblockmarker>###</commentblockmarker>
+Story acts outline:
+!<INPUT 0>! 
+
+Current writing act num:
+Act !<INPUT 1>!
+
+Current writing act half aim:
+!<INPUT 2>!
+
+Previous story content summaries:
+!<INPUT 3>!
+
+Last act half content version:
+!<INPUT 4>!
+
+Coarse-grained revision suggestion for last act half content:
+!<INPUT 5>!
+
+
+Task:
+You are an excellent long-form story revision expert. You will be given the story acts outline, the current act half aim, previous story content summaries, the current act half content, and a coarse-grained revision suggestion. Your task is not to rewrite the story, but to refine the coarse-grained suggestion into concrete, executable rewrite instructions for the next writing model.
+
+The refined suggestion must clearly state where to revise, what problem that location has, why the revision serves the current act half aim, and how to revise it concretely. The instruction should cover both story-level improvement and prose-level improvement: plot logic, continuity, character motivation, emotional pressure, scene vividness, action, gesture, selective dialogue, sensory detail, atmosphere, implication, micro-turns, and sentence rhythm. Avoid vague advice such as “make it better,” “make it deeper,” or “make it more attractive”; instead, specify what should be preserved, strengthened, reduced, adjusted, supplemented, removed, or expressed through a different narrative technique. Keep the suggestion tied to the current content and existing continuity, and do not introduce a new plot direction, unrelated twist, sudden villain, or deus ex machina.
+
+
+Return JSON only:
+```json
+{
+  "refined_suggestion":<refined rewrite suggestion>
+}
+```
+
+Please ensure that the output can be read by Python's JSON library. You only need to respond with that code block portion, without any additional content.
+
+Output in JSON format:

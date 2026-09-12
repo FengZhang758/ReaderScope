@@ -1,0 +1,58 @@
+# ==============================
+# Python
+# ==============================
+
+__pycache__/
+*.py[cod]
+__init__.py
+
+# ==============================
+# Virtual environments / caches
+# ==============================
+
+.venv/
+.cache/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# ==============================
+# IDE
+# ==============================
+
+.vscode/
+.idea/
+
+# ==============================
+# Runtime outputs
+# ==============================
+
+results/
+output/
+logs/
+
+online_writing/reader_dim/logs/
+
+# ==============================
+# Calibration outputs
+# ==============================
+
+calibration/data/raw_data/
+calibration/results/draw_raw_curves/
+calibration/results/soft_dtw-k_medoids/
+*.png
+
+# ==============================
+# Large / private datasets
+# ==============================
+
+# data/
+# offline_reading/stories/
+
+# ==============================
+# Temporary files
+# ==============================
+
+*.log
+.DS_Store
+Thumbs.db
