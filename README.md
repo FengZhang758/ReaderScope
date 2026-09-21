@@ -1,4 +1,9 @@
 # ReaderScope
+## Introduction
+<p align="center">
+  <img src="assets/OverView.png" alt="Overview of the ReaderScope framework" width="100%">
+</p>
+
 
 Official implementation of **ReaderScope: From Offline Reader-Response Calibration to Online Controlled Story Generation** (EMNLP 2026 main conference paper).
 
