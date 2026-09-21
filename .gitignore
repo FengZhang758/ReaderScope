@@ -40,7 +40,7 @@ online_writing/reader_dim/logs/
 calibration/data/raw_data/
 calibration/results/draw_raw_curves/
 calibration/results/soft_dtw-k_medoids/
-*.png
+
 
 # ==============================
 # Large / private datasets
